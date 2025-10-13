@@ -1,9 +1,9 @@
 *
-data/
-*.jpg
+#data/  
+#*.jpg
 *.png
 *.zip
-hymenoptera_data/
+#hymenoptera_data/
 lightning_logs/
 __pycche__
 .DS_Store
